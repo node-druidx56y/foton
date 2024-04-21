@@ -13,7 +13,7 @@
     "type": "git",
     "url": "https://github.com/vanishmax/foton.git"
   },
-  "homepage": "https://github.com/vanishmax/foton/tree/main/packages/cli",
+  "homepage": "https://github.com/vanishmax/foton/tree/main/packages/api",
   "bugs": "https://github.com/vanishmax/foton/issues",
   "type": "module",
   "files": [
