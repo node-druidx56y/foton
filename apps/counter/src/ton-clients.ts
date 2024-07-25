@@ -1,5 +1,5 @@
 import { createWalletClientUI, createPublicClient, createContractClient } from '@fotonjs/core';
-import fotonClient from '@fotonjs/client';
+import { SimpleCounter } from '@fotonjs/contracts/counter';
 
 export const walletClient = createWalletClientUI({
   chain: 'testnet',
@@ -12,7 +12,7 @@ export const publicClient = createPublicClient({
 });
 
 export const counterClient = createContractClient({
-  contract: fotonClient.counter,
+  contract: SimpleCounter,
   publicClient,
   walletClient,
 });
